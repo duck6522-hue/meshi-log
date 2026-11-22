@@ -2105,3 +2105,344 @@
 大正製薬 ; リポビタンゼリーZERO ; たいしょう 大正 りぽびたん リポビタン ぜりー ゼリー ; 180 ; 0 ; 0 ; 0 ; 8.5 ; - ; 0.20 ; 1袋(180g)=180 ; https://www.catalog-taisho.com/category/01/004/06269/
 大正製薬 ; リポビタンゼリー パフォーマンス ; たいしょう 大正 りぽびたん リポビタン ぜりー ゼリー ; 160 ; 150 ; 0 ; 0 ; 37.8 ; - ; 0.29 ; 1袋(160g)=160 ; https://www.catalog-taisho.com/category/01/004/04213/
 大正製薬 ; ローヤルゼリープラセンタ ; たいしょう 大正 りぽびたん リポビタン ぜりー ゼリー ; 50 ; 15 ; 0.4 ; 0 ; 3.1 ; - ; 0.025 ; 1本(50ml)=50 ; https://www.catalog-taisho.com/category/01/004/20144/
+
+# 丸大食品（燻製屋など）。公式の商品情報サイトの栄養成分（2026年11月22日に取得） https://www.marudai.jp/products/
+丸大食品 ; 燻製屋熟成あらびきポークウインナー ; まるだい 丸大 くんせいや ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 330 ; 13.5 ; 30.4 ; 0.7 ; - ; 2.1 ; 1袋=90 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00001
+丸大食品 ; ふんわりうす切り ロースハム ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 101 ; 13.9 ; 2.1 ; 6.6 ; - ; 3.2 ; 1パック=58 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00011
+丸大食品 ; ふんわりうす切り ロース生ハム ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 136 ; 24.1 ; 3.5 ; 1.9 ; - ; 3.5 ; 1パック=32 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00012
+丸大食品 ; ふんわりうす切り ビアソーセージ ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 307 ; 11.3 ; 27.8 ; 2.8 ; - ; 2.3 ; 1パック=70 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00013
+丸大食品 ; いつも新鮮ロースハム 4パック ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 101 ; 13.9 ; 2.1 ; 6.6 ; - ; 3.2 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00021
+丸大食品 ; チキンナゲット ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 198 ; 12.4 ; 7.6 ; 19.9 ; - ; 1.8 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00026
+丸大食品 ; 味の主演 こくうまジューシーウインナー ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 357 ; 9.6 ; 33.6 ; 4 ; - ; 2.1 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00067
+丸大食品 ; 味の主演 ボロニアソーセージ ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 270 ; 11.7 ; 22 ; 6.3 ; - ; 2.6 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00068
+丸大食品 ; ブロックベーコン ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 185 ; 13.7 ; 12.8 ; 3.8 ; - ; 2.3 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00072
+丸大食品 ; 丸大屋のこだわり黒叉焼 ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 262 ; 15.8 ; 20.2 ; 4.3 ; - ; 2.4 ; 1パック=45 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00074
+丸大食品 ; おべんとうの赤ウインナー ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 263 ; 10.6 ; 22.3 ; 5 ; - ; 1.8 ; 1袋=78 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00076
+丸大食品 ; 串つきフランク 10本入 ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 326 ; 11.6 ; 28.9 ; 4.9 ; - ; 2 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00078
+丸大食品 ; ライトカレン 3本束 ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 488 ; 25.1 ; 40.8 ; 5 ; - ; 3.5 ; 1本=60 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00079
+丸大食品 ; フィッシュソーセージ 5本束 ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 124 ; 9 ; 2.7 ; 15.8 ; - ; 1.8 ; 1本=60 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00083
+丸大食品 ; フィッシュソーセージ 4本入 ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 124 ; 9 ; 2.7 ; 15.8 ; - ; 1.8 ; 1袋=92 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00177
+丸大食品 ; Soup STYLE ポトフの素 ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 5 ; 0.5 ; 0.2 ; 0.4 ; - ; 1.2 ; 1袋=750 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00195
+丸大食品 ; チキンハンバーグ ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 165 ; 8.6 ; 7.3 ; 16.3 ; - ; 2.5 ; 1袋=69 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00228
+丸大食品 ; いつも新鮮ハーフベーコン 3パック ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 185 ; 13.7 ; 12.8 ; 3.8 ; - ; 2.3 ; 1製品=90 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00238
+丸大食品 ; とろ〜りチーズかまぼこ 4本入 ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 135 ; 10.4 ; 4 ; 14.4 ; - ; 1.9 ; 1本=20 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00254
+丸大食品 ; 楽しいお弁当ミートボール トマトソース味 3個束 ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 155 ; 8.2 ; 5.1 ; 19 ; - ; 2.4 ; 1袋=57 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00255
+丸大食品 ; Soup STYLE ミネストローネの素 ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 18 ; 0.5 ; 1.2 ; 1.2 ; - ; 1.4 ; 1袋=750 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00263
+丸大食品 ; スンドゥブ 辛口 ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 61 ; 2.8 ; 4.4 ; 2.6 ; - ; 2 ; 1袋=300 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00292
+丸大食品 ; 楽しいお弁当ミートボール てりやき味 3個束 ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 155 ; 8.3 ; 5.3 ; 18.5 ; - ; 2.5 ; 1袋=57 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00317
+丸大食品 ; 切落し生ハム ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 159 ; 20.8 ; 6.6 ; 4 ; - ; 5.2 ; 1パック=80 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00321
+丸大食品 ; 朝食の定番 ロースハム 80g ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 101 ; 13.9 ; 2.1 ; 6.6 ; - ; 3.2 ; 1パック=80 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00326
+丸大食品 ; 北海道カルパス 4本束 ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 510 ; 21.3 ; 44 ; 7.1 ; - ; 4.3 ; 1本=35 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00335
+丸大食品 ; スンドゥブ マイルド ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 79 ; 2.7 ; 5.6 ; 4.5 ; - ; 2.2 ; 1袋=300 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00402
+丸大食品 ; いつも新鮮ロースハム 3パック ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 101 ; 13.9 ; 2.1 ; 6.6 ; - ; 3.2 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00444
+丸大食品 ; Newバーガー ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 182 ; 8.5 ; 8.8 ; 17.3 ; - ; 2.2 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00449
+丸大食品 ; 藻塩の匠 特撰ロースハム ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 132 ; 21 ; 5.3 ; 0 ; - ; 1.4 ; 1パック=50 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00458
+丸大食品 ; あらびきステーキ ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 247 ; 10.3 ; 17.8 ; 11.4 ; - ; 2.2 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00460
+丸大食品 ; ミルトポゥミニミニウインナー ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 283 ; 13 ; 21.7 ; 8.8 ; - ; 2.6 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00469
+丸大食品 ; チーズ入りバーガー ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 159 ; 8.7 ; 6.6 ; 16.2 ; - ; 2.2 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00587
+丸大食品 ; チキンドリアソース3袋入 ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 75 ; 5.1 ; 3.4 ; 6.1 ; - ; 1.5 ; 1袋=130 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00619
+丸大食品 ; ミラノ風ドリアソース3袋入 ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 81 ; 3.5 ; 2.6 ; 11 ; - ; 2 ; 1袋=130 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00628
+丸大食品 ; 本焼工房切れてる!焼豚 ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 154 ; 15.5 ; 6.7 ; 8 ; - ; 2.9 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00638
+丸大食品 ; チキンハンバーグ てりやき味 ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 168 ; 8.3 ; 6.8 ; 18.3 ; - ; 2.5 ; 1袋=69 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00643
+丸大食品 ; ビストロ倶楽部 濃厚カレー 辛口 4袋入 ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 86 ; 1.5 ; 4.4 ; 10.1 ; - ; 1.8 ; 1袋=170 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00664
+丸大食品 ; ビストロ倶楽部 濃厚カレー 甘口 4袋入 ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 90 ; 1.6 ; 4.6 ; 10.6 ; - ; 1.6 ; 1袋=170 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00665
+丸大食品 ; ビストロ倶楽部 濃厚カレー 中辛 4袋入 ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 85 ; 1.7 ; 4.1 ; 10.4 ; - ; 1.8 ; 1袋=170 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00671
+丸大食品 ; 藻塩の匠 特撰ももハム ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 101 ; 19 ; 2.8 ; 0 ; - ; 2.1 ; 1パック=50 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00674
+丸大食品 ; 黒胡椒ソーセージ ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 276 ; 10.7 ; 22.2 ; 8.3 ; - ; 2.7 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00680
+丸大食品 ; ふんわりうす切り パストラミポーク ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 169 ; 12.6 ; 9.5 ; 8.2 ; - ; 2.5 ; 1パック=55 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00700
+丸大食品 ; シェフの匠 バターチキンカレー中辛3袋入 ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 105 ; 2.3 ; 7 ; 8.2 ; - ; 2 ; 1袋=135 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00743
+丸大食品 ; 特級ベーコン ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 207 ; 17 ; 15 ; 1.1 ; - ; 1.9 ; 1パック=95 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00752
+丸大食品 ; シェフの匠 キーマカレー中辛3袋入 ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 95 ; 6.3 ; 3.9 ; 8.7 ; - ; 1.6 ; 1袋=135 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00780
+丸大食品 ; いつも新鮮ハーフベーコン 4パック ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 185 ; 13.7 ; 12.8 ; 3.8 ; - ; 2.3 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00794
+丸大食品 ; 徳用赤ウインナー ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 308 ; 11 ; 27.4 ; 4.4 ; - ; 1.9 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00826
+丸大食品 ; 岩見沢 もも生ハム ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 159 ; 20.8 ; 6.6 ; 4 ; - ; 5.2 ; 1パック=80 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00837
+丸大食品 ; 岩見沢 肩ロース生ハム ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 232 ; 18.7 ; 15.9 ; 3.6 ; - ; 6.1 ; 1パック=80 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00838
+丸大食品 ; 朝食の定番 ハーフベーコン ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 185 ; 13.7 ; 12.8 ; 3.8 ; - ; 2.3 ; 1パック=70 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00840
+丸大食品 ; ロングウインナー ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 283 ; 13 ; 21.7 ; 8.8 ; - ; 2.6 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00894
+丸大食品 ; 北海道カルパス 3本入 ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 510 ; 21.3 ; 44 ; 7.1 ; - ; 4.3 ; 1パック=27 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00900
+丸大食品 ; 朝食の定番 厚切りベーコン ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 185 ; 13.7 ; 12.8 ; 3.8 ; - ; 2.3 ; 1パック=73 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=00925
+丸大食品 ; サラダチキン切落し スモーク ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 111 ; 22.8 ; 1.2 ; 2.5 ; - ; 1.9 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01007
+丸大食品 ; サラダチキン切落し ハーブ ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 93 ; 20.3 ; 1.1 ; 0.7 ; - ; 1.6 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01008
+丸大食品 ; 徳用ウインナーやわらかうす皮タイプ ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 293 ; 14.4 ; 23.3 ; 6.5 ; - ; 2.6 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01050
+丸大食品 ; ゴールデンウインナー10本束 ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 264 ; 11.8 ; 21 ; 7 ; - ; 2.3 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01055
+丸大食品 ; ディナーシェフ チーズ入りハンバーグ ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 199 ; 8.9 ; 13 ; 11.5 ; - ; 1.7 ; 1袋=93 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01058
+丸大食品 ; ディナーシェフ デミグラスハンバーグ ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 191 ; 12.8 ; 11.7 ; 8.6 ; - ; 1.6 ; 1袋=93 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01059
+丸大食品 ; サラダチキン切落し プレーン ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 97 ; 20.2 ; 1.1 ; 1.6 ; - ; 1.6 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01060
+丸大食品 ; サラダチキン プレーン ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 102 ; 20.5 ; 2 ; 0.5 ; - ; 1.5 ; 1袋=90 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01061
+丸大食品 ; サラダチキン ハーブ ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 94 ; 18.9 ; 1.5 ; 1.1 ; - ; 1.8 ; 1袋=90 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01063
+丸大食品 ; 燻製屋熟成あらびきポークウインナー 468g ; まるだい 丸大 くんせいや ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 330 ; 13.5 ; 30.4 ; 0.7 ; - ; 2.1 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01078
+丸大食品 ; 生ハム肩ロース ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 232 ; 18.7 ; 15.9 ; 3.6 ; - ; 6.1 ; 1パック=20 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01084
+丸大食品 ; お料理ベーコン ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 185 ; 13.7 ; 12.8 ; 3.8 ; - ; 2.3 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01087
+丸大食品 ; スンドゥブ マイルド 3袋入 ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 79 ; 2.7 ; 5.6 ; 4.5 ; - ; 2.2 ; 1袋=150 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01092
+丸大食品 ; スンドゥブ 辛口 3袋入 ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 61 ; 2.8 ; 4.4 ; 2.6 ; - ; 2 ; 1袋=150 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01093
+丸大食品 ; 燻製屋 熟成あらびきポークウインナー 306g ; まるだい 丸大 くんせいや ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 330 ; 13.5 ; 30.4 ; 0.7 ; - ; 2.1 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01112
+丸大食品 ; ロースハム 176g ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 101 ; 13.9 ; 2.1 ; 6.6 ; - ; 3.2 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01226
+丸大食品 ; 本焼工房 焼豚 ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 150 ; 16.5 ; 7.2 ; 4.9 ; - ; 2.4 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01230
+丸大食品 ; 海老ドリアソース3袋入 ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 71 ; 1.5 ; 3.3 ; 8.7 ; - ; 1.4 ; 1袋=110 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01235
+丸大食品 ; 徳用皮なしウインナー ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 302 ; 11.4 ; 25.5 ; 6.6 ; - ; 2.1 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01258
+丸大食品 ; 朝食の定番 チョップドハム ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 167 ; 14 ; 9.2 ; 7 ; - ; 2.8 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01311
+丸大食品 ; 朝食の定番 ビアソーセージ ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 313 ; 10.4 ; 26.4 ; 8.5 ; - ; 2.5 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01313
+丸大食品 ; サラダチキンロースト 藻塩仕立て ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 106 ; 19.9 ; 2 ; 2.1 ; - ; 1.9 ; 1袋=78 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01337
+丸大食品 ; サラダチキンロースト 黒胡椒 ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 111 ; 19.2 ; 2.2 ; 3.6 ; - ; 1.9 ; 1袋=78 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01338
+丸大食品 ; おつまみバル 鶏もも黒胡椒焼き ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 156 ; 17.6 ; 8.3 ; 2.7 ; - ; 1.2 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01340
+丸大食品 ; パパッと使える切落しベーコン ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 190 ; 14.1 ; 11.6 ; 7.2 ; - ; 2.8 ; 1袋=95 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01361
+丸大食品 ; ちいかわフィッシュソーセージ ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 124 ; 9 ; 2.7 ; 15.8 ; - ; 1.8 ; 1箱=40 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01386
+丸大食品 ; 徳用ミニミニウインナー ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 283 ; 13 ; 21.7 ; 8.8 ; - ; 2.6 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01388
+丸大食品 ; 徳用ウインナー 585g ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 293 ; 14.4 ; 23.3 ; 6.5 ; - ; 2.6 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01389
+丸大食品 ; ひとくちカルパス 10個入 ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 510 ; 21.3 ; 44 ; 7.1 ; - ; 4.3 ; 1パック=27 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01398
+丸大食品 ; おいしいひと休み Cafelf チョコレートスコーン ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 442 ; 8 ; 21.5 ; 54.2 ; - ; 1.5 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01412
+丸大食品 ; おいしいひと休み Cafelf アールグレイスコーン ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 427 ; 8.1 ; 20 ; 53.6 ; - ; 1.5 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01413
+丸大食品 ; 味の主演 ボロニアソーセージ 400g ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 270 ; 11.7 ; 22 ; 6.3 ; - ; 2.6 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01414
+丸大食品 ; たっぷり使えるロースハム ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 101 ; 13.9 ; 2.1 ; 6.6 ; - ; 3.2 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01420
+丸大食品 ; たっぷり使えるベーコン ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 185 ; 13.7 ; 12.8 ; 3.8 ; - ; 2.3 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01421
+丸大食品 ; 酸辣湯 ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 55 ; 2.9 ; 2.1 ; 6.2 ; - ; 2 ; 1袋=300 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01442
+丸大食品 ; プロテインチキンスティック ブラックペッパー ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 177 ; 18.7 ; 9 ; 5.3 ; - ; 1.9 ; 1袋=108 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01449
+丸大食品 ; プロテインチキンスティック マイルドソルト ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 178 ; 18.6 ; 9.2 ; 5.3 ; - ; 1.9 ; 1袋=108 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01450
+丸大食品 ; 徳用赤ウインナー 380g ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 308 ; 11 ; 27.4 ; 4.4 ; - ; 1.9 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01457
+丸大食品 ; スンドゥブ 旨極辛 ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 58 ; 2 ; 2.4 ; 7.2 ; - ; 2 ; 1袋=300 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01466
+丸大食品 ; 仮面ライダーマイス フィッシュソーセージ ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 139 ; 8.8 ; 5.6 ; 13.3 ; - ; 1.9 ; 1箱=40 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01473
+丸大食品 ; ロースハム ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 101 ; 13.9 ; 2.1 ; 6.6 ; - ; 3.2 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01479
+丸大食品 ; 短冊カット パンチェッタ ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 314 ; 15.4 ; 26.9 ; 2.5 ; - ; 4.5 ; 1パック=65 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01481
+丸大食品 ; 朝食の定番 ブロックベーコン ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 185 ; 13.7 ; 12.8 ; 3.8 ; - ; 2.3 ; 1パック=80 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01482
+丸大食品 ; ビストロ倶楽部 濃厚シチュービーフ ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 97 ; 2.4 ; 5.4 ; 9.6 ; - ; 0.9 ; 1袋=110 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01486
+丸大食品 ; ビストロ倶楽部 濃厚シチュークリーム ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 75 ; 2.7 ; 3.5 ; 8.2 ; - ; 1.3 ; 1袋=130 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01487
+丸大食品 ; リラックマポテト ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 284 ; 3.5 ; 18.8 ; 25.2 ; - ; 1 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01493
+丸大食品 ; ちいかわ ウインナー ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 326 ; 11.6 ; 28.9 ; 4.9 ; - ; 2 ; 1袋=63 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01495
+丸大食品 ; 具のっけ亭 厚切りチャーシュー ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 199 ; 16.4 ; 14.6 ; 0.4 ; - ; 3 ; 1パック=80 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01500
+丸大食品 ; パクティーヤ ハム&チーズ ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 284 ; 7.7 ; 11.5 ; 37.4 ; - ; 1.7 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01506
+丸大食品 ; サラダチキンスティック 3種のハーブ ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 104 ; 20 ; 2.2 ; 1 ; - ; 1.8 ; 1袋=60 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01513
+丸大食品 ; サラダチキンスティック スモークペッパー ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 118 ; 22 ; 2.8 ; 1.1 ; - ; 2 ; 1袋=60 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01514
+丸大食品 ; ポケモン フィッシュソーセージ ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 124 ; 9 ; 2.7 ; 15.8 ; - ; 1.8 ; 1箱=40 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01516
+丸大食品 ; ぱくぱくポテト ジャーマンポテト風 ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 217 ; 4.9 ; 9.1 ; 28.9 ; - ; 1.5 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01519
+丸大食品 ; 韓国列伝 サムゲタンの素 ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 17 ; 1.1 ; 0.4 ; 2.3 ; - ; 1 ; 1袋=330 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01522
+丸大食品 ; 韓国列伝 ソルロンタンの素 ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 15 ; 1.6 ; 0.9 ; 0.1 ; - ; 1.1 ; 1袋=330 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01524
+丸大食品 ; おべんとうの赤ウインナーミニ ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 263 ; 10.6 ; 22.3 ; 5 ; - ; 1.8 ; 1袋=43 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01526
+丸大食品 ; 燻製屋ウインナー レモン&パセリ ; まるだい 丸大 くんせいや ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 340 ; 11.6 ; 32.4 ; 0.6 ; - ; 1.6 ; 1袋=80 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01527
+丸大食品 ; 肉だんご ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 201 ; 13.7 ; 10.8 ; 12.2 ; - ; 2.2 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01528
+丸大食品 ; いつも新鮮ももハム 3パック ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 99 ; 14.3 ; 1.8 ; 6.4 ; - ; 2.5 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01534
+丸大食品 ; にんにくスンドゥブ ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 77 ; 2.6 ; 5.6 ; 4 ; - ; 1.8 ; 1袋=300 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01536
+丸大食品 ; パパッと使える 切落しショルダーベーコン ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 183 ; 16.7 ; 10.2 ; 6.1 ; - ; 2.4 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01538
+丸大食品 ; 岩見沢 パンチェッタ ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 314 ; 15.4 ; 26.9 ; 2.5 ; - ; 4.5 ; 1パック=70 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01539
+丸大食品 ; パパッと使える キザミハム ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 142 ; 16.1 ; 6.1 ; 5.6 ; - ; 2.7 ; 1袋=60 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01543
+丸大食品 ; 韓国列伝 旨辛豚じゃがの素 ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 77 ; 1.8 ; 3.8 ; 9 ; - ; 2.3 ; 1袋=230 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01545
+丸大食品 ; ごほうびディッシュ ビーフシチュー ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 96 ; 2.5 ; 4.6 ; 11.2 ; - ; 1.2 ; 1袋=150 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01546
+丸大食品 ; ごほうびディッシュ クリームシチュー ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 83 ; 3.4 ; 3.3 ; 9.9 ; - ; 1.2 ; 1袋=150 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01547
+丸大食品 ; パクティーヤ とろけるクワトロチーズ ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 304 ; 9.9 ; 13.7 ; 35.3 ; - ; 1.5 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01549
+丸大食品 ; たっぷり使えるミニミニウインナー ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 283 ; 13 ; 21.7 ; 8.8 ; - ; 2.6 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01550
+丸大食品 ; ももハム ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 99 ; 14.3 ; 1.8 ; 6.4 ; - ; 2.5 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01551
+丸大食品 ; チキンミートボール 特製ソース味 ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 150 ; 8.7 ; 5.9 ; 15.4 ; - ; 2.5 ; 1袋=57 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01554
+丸大食品 ; パパッとシェフ スパイスキーマカレーの素 ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 76 ; 2.5 ; 3.1 ; 9.6 ; - ; 4.6 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01560
+丸大食品 ; パパッとシェフ バジル香るガパオライスの素 ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 81 ; 2.8 ; 0.9 ; 15.3 ; - ; 5.1 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01561
+丸大食品 ; シェフの匠 スパイスカレー辛口3袋入 ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 80 ; 3.1 ; 4.3 ; 7.1 ; - ; 1.7 ; 1袋=125 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01563
+丸大食品 ; パクティーヤ ケバブ風チキン ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 320 ; 7.6 ; 14.9 ; 38.8 ; - ; 2 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01564
+丸大食品 ; フィッシュソーセージ 4本束 ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 124 ; 9 ; 2.7 ; 15.8 ; - ; 1.8 ; 1本=60 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01567
+丸大食品 ; ささっと旨麺 かけて旨い 酸辣湯麺の素 ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 51 ; 1.9 ; 2.3 ; 5.6 ; - ; 2.5 ; 1袋=250 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01568
+丸大食品 ; ささっと旨麺 かけて旨い 麻辣湯麺の素 ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 49 ; 2.7 ; 2.7 ; 3.5 ; - ; 2.3 ; 1袋=250 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01569
+丸大食品 ; おうちでトルティーヤ ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 353 ; 6.6 ; 11.5 ; 55.7 ; - ; 1.3 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01570
+丸大食品 ; 国産豚もつ煮 ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 66 ; 6.8 ; 2.9 ; 3.2 ; - ; 1.8 ; 1袋=300 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01571
+丸大食品 ; 魚!魚!魚!ソーセージ ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 124 ; 9 ; 2.7 ; 15.8 ; - ; 1.8 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01573
+丸大食品 ; 燻製屋熟成ウインナー 旨辛チョリソー ; まるだい 丸大 くんせいや ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 330 ; 13.5 ; 30.4 ; 0.7 ; - ; 2.1 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01574
+丸大食品 ; 燻製屋熟成ウインナー ブラックペッパー ; まるだい 丸大 くんせいや ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 342 ; 12.3 ; 32 ; 1.1 ; - ; 2 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01575
+丸大食品 ; 燻製屋 とろける濃厚チーズ ; まるだい 丸大 くんせいや ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 341 ; 12.9 ; 31.8 ; 0.7 ; - ; 2.1 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01576
+丸大食品 ; 角スライスハム ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 172 ; 13 ; 9.2 ; 9.3 ; - ; 2.3 ; 1パック=82 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01577
+丸大食品 ; たっぷり使えるチキンナゲット ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 198 ; 12.4 ; 7.6 ; 19.9 ; - ; 1.8 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01578
+丸大食品 ; 具のっけ亭 蒸し鶏ほぐし ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 100 ; 21.3 ; 1.4 ; 0.5 ; - ; 1.7 ; 1袋=60 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01580
+丸大食品 ; 揚 鶏つくね ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 259 ; 13.7 ; 17.4 ; 11.8 ; - ; 2.2 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01581
+丸大食品 ; パパッとシェフ タコライスの素 ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 69 ; 3 ; 1.1 ; 11.8 ; - ; 5.3 ; 1袋=100 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01582
+丸大食品 ; おうちでトルティーヤ タコスミート ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 130 ; 7 ; 7.2 ; 9.3 ; - ; 2 ; 1袋=120 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01583
+丸大食品 ; ソフトサラミ ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 330 ; 13 ; 29.2 ; 3.9 ; - ; 2.3 ; 1パック=50 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01585
+丸大食品 ; ファミリーカルパス(ジッパー付) ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 415 ; 25.6 ; 27.3 ; 16.8 ; - ; 5.6 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01587
+丸大食品 ; 業務用カレー中辛 ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 58 ; 1.5 ; 1.9 ; 8.6 ; - ; 2.1 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01588
+丸大食品 ; ポケモン ウインナー ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 326 ; 11.6 ; 28.9 ; 4.9 ; - ; 2 ; 1袋=63 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01589
+丸大食品 ; 燻製屋熟成ウインナー 旨み重なる濃厚味 ; まるだい 丸大 くんせいや ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 322 ; 12.9 ; 29.9 ; 0.4 ; - ; 1.8 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01590
+丸大食品 ; いつも新鮮ショルダーベーコン 3パック ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 165 ; 13.2 ; 10 ; 5.6 ; - ; 2.6 ; 1製品=96 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01591
+丸大食品 ; 具のっけ亭 チャーシュー肩ロース使用 ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 219 ; 15.3 ; 17.5 ; 0.1 ; - ; 2.5 ; 1パック=45 ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01592
+丸大食品 ; チキンナゲット ブラックペッパー ; まるだい 丸大 ういんなー ウインナー そーせーじ はむ ハム べーこん ; 100 ; 220 ; 11.6 ; 9.6 ; 21.7 ; - ; 1.9 ;  ; https://www.marudai.jp/CGI/products/item/detail.cgi?itm_cd=01593
+
+# 日本ハム。公式「栄養成分・アレルギー情報 一覧」（2026年11月22日に取得） https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; あらびき グルメイドステーキ® ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 50 ; 177 ; 5 ; 16.6 ; 2 ; - ; 1 ; 1枚=50 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; これは便利 ロース生ハム ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 17 ; 28 ; 4.9 ; 0.7 ; 0.5 ; - ; 0.9 ; 1パック=17 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; つるしベーコン ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 100 ; 255 ; 15.6 ; 19.5 ; 4.3 ; - ; 4 ;  ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; ぱくぱくポーク ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 100 ; 338 ; 11.9 ; 29.3 ; 6.7 ; - ; 2.2 ;  ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; もう切ってますよ! 切れ目入り赤ウインナー ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 50 ; 172 ; 5.1 ; 14.9 ; 4.4 ; - ; 1.6 ; 1パック=50 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; もう切ってますよ! 焼豚 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 100 ; 152 ; 12.6 ; 6.1 ; 11.6 ; - ; 4.2 ;  ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; アンティエ® オリーブ&バジル ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 100 ; 291 ; 13.5 ; 25.9 ; 0.9 ; - ; 2 ;  ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; アンティエ® ブラックペッパー ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 100 ; 294 ; 13.9 ; 26.2 ; 0.6 ; - ; 1.7 ;  ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; アンティエ® レモン&パセリ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 100 ; 277 ; 13.6 ; 23.8 ; 2 ; - ; 1.7 ;  ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; クイックパック シャウスライス ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 100 ; 339 ; 12.4 ; 30.9 ; 2.8 ; - ; 2.1 ;  ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; サラダデッラビアシンケン ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 52 ; 107 ; 5.5 ; 8.6 ; 2 ; - ; 1.1 ; 1パック=52 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; サラダデッラモルタデッラ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 52 ; 159 ; 4.1 ; 15 ; 1.9 ; - ; 1.1 ; 1パック=52 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; シャウエッセン® ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 100 ; 325 ; 12.4 ; 29.3 ; 2.9 ; - ; 1.9 ;  ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; シャウエッセン® スペシャルロング ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 100 ; 325 ; 12.4 ; 29.3 ; 2.9 ; - ; 1.9 ;  ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; シャウエッセン® 北海道 プレミアム® ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 100 ; 335 ; 11.7 ; 30.5 ; 3.3 ; - ; 2 ;  ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; シャウエッセン® おいちぃず ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 94 ; 321 ; 12.4 ; 28.7 ; 3.3 ; - ; 2.3 ; 1パック=94 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; シャウエッセン® パワ辛 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 98 ; 357 ; 11.5 ; 32.9 ; 3.6 ; - ; 2.3 ; 1パック=98 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; シャウエッセン® (トレイ入り) ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 90 ; 294 ; 10.4 ; 26.8 ; 2.8 ; - ; 1.7 ; 1パック=90 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; シャウスライス(3パック) ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 100 ; 357 ; 11.1 ; 33.1 ; 3.6 ; - ; 2.3 ;  ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; シャウエッセンR シャウブロック ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 100 ; 315 ; 12.6 ; 27.3 ; 4.6 ; - ; 2.3 ;  ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; ベーコロンあらびきポークスライス ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 100 ; 173 ; 12.9 ; 12 ; 3.3 ; - ; 3.2 ;  ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; シャウエッセンR ベーコンの様に使えるシャウスライス ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 100 ; 357 ; 11.1 ; 33.1 ; 3.6 ; - ; 2.3 ;  ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; ムクナ無えんせきあらびきウインナー ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 92 ; 310 ; 9.8 ; 26.8 ; 7.5 ; - ; 1.9 ; 1パック=92 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; ムクナ無えんせきハーフベーコン ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 50 ; 138 ; 8.7 ; 11.1 ; 0.7 ; - ; 1 ; 1パック=50 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; ムクナ無えんせきロースハム ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 55 ; 94 ; 11.4 ; 5.1 ; 0.5 ; - ; 1.3 ; 1パック=55 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; モーニングサーブ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 100 ; 395 ; 11.8 ; 37.8 ; 1.9 ; - ; 2.4 ;  ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; リッチベーコン ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 49 ; 115 ; 7.8 ; 8.6 ; 1.6 ; - ; 1.1 ; 1パック=49 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; リッチロースハム ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 54 ; 71 ; 10.5 ; 2.6 ; 1.4 ; - ; 1.4 ; 1パック=54 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; リッチ肩ロース生ハム ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 39 ; 101 ; 7.5 ; 7.5 ; 0.8 ; - ; 2.2 ; 1パック=39 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; ロング シャウエッセン® ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 100 ; 325 ; 12.4 ; 29.3 ; 2.9 ; - ; 1.9 ;  ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 切らずに使える短冊ベーコン ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 100 ; 221 ; 13.5 ; 17.3 ; 2.9 ; - ; 3 ;  ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 切り落しばら焼豚 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 96 ; 278 ; 12.5 ; 21.6 ; 8.3 ; - ; 2.5 ;  ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 小さな シャウエッセン® ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 79 ; 256 ; 9.8 ; 23.1 ; 2.3 ; - ; 1.5 ; 1パック=79 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 彩りキッチン® ハーフベーコン ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 100 ; 251 ; 15 ; 20 ; 2.7 ; - ; 2.7 ;  ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 彩りキッチン® ロースハム ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 100 ; 116 ; 14 ; 4.1 ; 5.8 ; - ; 3.3 ;  ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 森の薫り® あらびきウインナー ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 100 ; 362 ; 9.6 ; 33.2 ; 6.3 ; - ; 2.5 ;  ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 森の薫り® ハーフベーコン ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 48 ; 161 ; 7.3 ; 14.2 ; 0.9 ; - ; 0.9 ; 1パック=48 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 森の薫り® ロースハム ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 58 ; 72 ; 12.8 ; 1.9 ; 0.9 ; - ; 1.4 ; 1パック=58 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 潤の匠スモークチキン切り落とし ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 100 ; 128 ; 20 ; 4.9 ; 1 ; - ; 2.6 ;  ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 潤の匠ベーコン切り落とし ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 96 ; 265 ; 13.6 ; 22.1 ; 2.9 ; - ; 2.7 ; 1パック=96 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 潤の匠ホワイトロース切り落とし ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 100 ; 134 ; 16.2 ; 7.2 ; 1.2 ; - ; 2.1 ; 1パック=100 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 潤の匠ロースハム切り落とし ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 96 ; 129 ; 15.6 ; 6.9 ; 1.2 ; - ; 2 ; 1パック=96 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 潤の匠焼豚切り落とし ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 90 ; 124 ; 17.3 ; 2.3 ; 8.5 ; - ; 3.1 ; 1パック=90 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 皮なし ウイニー® ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 72 ; 149 ; 7.9 ; 10.3 ; 6.2 ; - ; 1.7 ; 1パック=72 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 美食の定番® 切り落としホワイトももハム ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 100 ; 116 ; 18.4 ; 3.5 ; 2.8 ; - ; 3.7 ;  ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 豊潤R あらびきウインナー ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 80 ; 286 ; 7 ; 26.6 ; 4.6 ; - ; 1.8 ; 1パック=80 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 中華名菜® 白菜クリーム煮(期間限定) ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 265 ; 469 ; 18.1 ; 29.9 ; 31.8 ; - ; 6 ; 1パック=265 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; あっさり甘酢の肉団子 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 174 ; 306 ; 13.2 ; 13.1 ; 33.9 ; - ; 2.6 ;  ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; うずら卵を包んだ肉だんご ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 204 ; 378 ; 22.4 ; 19.8 ; 27.5 ; - ; 3.1 ;  ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; お肉があればすぐできる ビビンバの具 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 200 ; 98 ; 4.4 ; 1.6 ; 16.4 ; - ; 3.9 ; 1パック=200 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; お肉があればすぐできる 肉じゃがの具 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 172 ; 104 ; 3.4 ; 1.5 ; 19.3 ; - ; 2.6 ; 1パック=172 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; お肉で巻いたチーズ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 20 ; 42 ; 2.1 ; 2.5 ; 2.8 ; - ; 0.3 ; 1個(標準=20 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; お肉で巻いたチーズ 大容量パック ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 100 ; 210 ; 10.7 ; 12.4 ; 13.9 ; - ; 1.7 ;  ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; お肉で巻いたチーズ(5個入) ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 20 ; 42 ; 2.1 ; 2.5 ; 2.8 ; - ; 0.3 ; 1個(標準=20 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; お肉と野菜の串カツ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 30 ; 79 ; 2.4 ; 5 ; 6.1 ; - ; 0.2 ; 【チキン&ポテト串】1本(標準=30 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; ささみで巻いたチーズ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 18 ; 31 ; 2.1 ; 1.3 ; 2.7 ; - ; 0.3 ; 1個(標準=18 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; わいわいごはん しみしみ豚バラ大根 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 186 ; 451 ; 12.8 ; 34.2 ; 22.9 ; - ; 6.1 ; 1パック=186 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; たれづけ竜田揚げ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 17 ; 39 ; 1.5 ; 1.9 ; 3.9 ; - ; 0.3 ; 1個(標準=17 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; ちっちゃなチーズハットグ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 30 ; 88 ; 1.6 ; 4.1 ; 11.2 ; - ; 0.3 ; 1個(標準=30 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; ちょいたしおでんの具 にくもち餃子 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 58 ; 105 ; 2.3 ; 3 ; 17.1 ; - ; 0.8 ; 1袋=58 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; ちょいたしおでんの具 コーン肉団子 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 90 ; 193 ; 5.8 ; 11.3 ; 16.9 ; - ; 1.5 ; 1袋=90 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; ちょいたしおでんの具 チーズ肉団子 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 120 ; 203 ; 14.2 ; 9.1 ; 16 ; - ; 2.5 ; 1袋=120 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; てりやき鶏つくね ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 17 ; 32 ; 1.8 ; 1.6 ; 2.5 ; - ; 0.3 ; 1個(標準=17 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; とろけたま角煮 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 105 ; 233 ; 9.8 ; 16.2 ; 12 ; - ; 1.6 ; 1パック=105 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; とろける4種チーズのハンバーグ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 82 ; 141 ; 8.4 ; 6.9 ; 11.2 ; - ; 1.4 ; 1個=82 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; とろける4種チーズのミニハンバーグ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 186 ; 377 ; 19 ; 22.1 ; 25.5 ; - ; 3.5 ; 1パック=186 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; どんぶり繁盛® 中華丼の具 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 138 ; 94 ; 6.2 ; 4.3 ; 7.7 ; - ; 2.4 ; 1食=138 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; どんぶり繁盛® 炙り鶏 親子丼の具 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 160 ; 93 ; 10.1 ; 2.4 ; 7.8 ; - ; 1.8 ; 1食=160 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; どんぶり繁盛® 牛丼の具 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 120 ; 216 ; 9.2 ; 14.6 ; 11.9 ; - ; 2.8 ; 1食=120 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; どんぶり繁盛® 麻婆丼の具 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 140 ; 114 ; 6.9 ; 4.8 ; 10.8 ; - ; 2.7 ; 1食=140 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; どんぶり繁盛® 牛すき焼き丼の具 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 95 ; 93 ; 4.6 ; 4.4 ; 8.8 ; - ; 1.8 ; 1食=95 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; どんぶり繁盛R 豚丼の具 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 120 ; 251 ; 9.2 ; 19.6 ; 9.4 ; - ; 2.5 ; 1食=120 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; ひとくちサイズのぷちドーナツ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 11 ; 51 ; 0.7 ; 2.9 ; 5.6 ; - ; 0.05 ; 1個(標準=11 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; みんなの食卓R ハンバーグ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 55 ; 104 ; 4.9 ; 5.5 ; 8.7 ; - ; 1.4 ; 1パック=55 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; アジア食彩館 ビビンバ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 95 ; 90 ; 3.3 ; 4.3 ; 9.4 ; - ; 1.7 ; 具材:1回分=95 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; エビチリ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 20 ; 28 ; 1 ; 1.1 ; 3.4 ; - ; 0.3 ; 1カップ(標準=20 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; カレー南蛮風カツ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 20 ; 51 ; 1.8 ; 2.9 ; 4.3 ; - ; 0.3 ; 1個(標準=20 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; コラーゲン玉 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 75 ; 27 ; 4.7 ; 0.3 ; 1.4 ; - ; 0.1 ; 1個=75 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; シェフの厨房® 4種チーズハンバーグ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 75 ; 158 ; 9.2 ; 10.1 ; 7.6 ; - ; 1.1 ; 1個(標準=75 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; シェフの厨房® プレミアム 肉汁あふれるデミグラスハンバーグ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 150 ; 253 ; 14.1 ; 16.2 ; 12.6 ; - ; 2.1 ; 1袋=150 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; シェフの厨房® プレミアム 肉汁あふれる和風ハンバーグ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 150 ; 289 ; 13.2 ; 21.6 ; 10.5 ; - ; 2.3 ; 1袋=150 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; シェフの厨房® 鉄板焼ハンバーグ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 75 ; 156 ; 8.9 ; 9.9 ; 7.7 ; - ; 1 ; 1個(標準=75 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; シャウエッセン® マスタード マイルド(辛さひかえめ) ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 40 ; 61 ; 2.8 ; 2.8 ; 6.1 ; - ; 1.4 ; 1個=40 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; シャウエッセンにピッタリ!!チーズソース ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 40 ; 118 ; 3.6 ; 11 ; 1.1 ; - ; 1 ; 1個=40 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; ソースキャベツメンチカツ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 17 ; 44 ; 1.2 ; 2.4 ; 4.4 ; - ; 0.4 ; 1個(標準=17 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; ソーセージカツ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 18 ; 53 ; 1.2 ; 3.8 ; 3.6 ; - ; 0.4 ; 1個(標準=18 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; タレづけカツ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 16 ; 47 ; 1.6 ; 2.9 ; 3.6 ; - ; 0.4 ; 1個(標準=16 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; チキチキボーン® 骨なしフライドチキン ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 100 ; 251 ; 14.6 ; 13 ; 18.9 ; - ; 2.7 ;  ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; チキチキボーン® 鶏かわチップス ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 27 ; 172 ; 5.6 ; 14.1 ; 5.7 ; - ; 0.6 ; 1パック=27 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; チキチキボーン®の素 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 100 ; 326 ; 10.2 ; 0.5 ; 70.2 ; - ; 10.2 ; 1袋=100 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; チキチキボーン®味の骨なしフライドチキン ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 48 ; 118 ; 6.4 ; 6.6 ; 8.3 ; - ; 0.9 ; 1枚(標準=48 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; チキポテ串 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 55 ; 138 ; 5.9 ; 8.7 ; 8.9 ; - ; 0.8 ; 1本(標準=55 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; チキンナゲット ソース2本付き ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 100 ; 289 ; 8.1 ; 19 ; 21.5 ; - ; 1.9 ; チキンナゲット=100 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; チキン南蛮 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 19 ; 40 ; 1.8 ; 1.7 ; 4.4 ; - ; 0.4 ; 1個(標準=19 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; テリヤキミートボール ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 70 ; 128 ; 5.6 ; 6.8 ; 11.1 ; - ; 1.2 ; 1袋=70 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; デミチーズチキンカツ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 19 ; 47 ; 1.6 ; 2.6 ; 4.3 ; - ; 0.3 ; 1個(標準=19 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; トルティーヤ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 180 ; 388 ; 10.8 ; 8.5 ; 67 ; - ; 3 ; 1パック=180 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; ベーコンポテト巻&鶏肉野菜巻 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 16 ; 34 ; 0.7 ; 2.2 ; 2.9 ; - ; 0.2 ; ベーコンポテト巻標準1個=16 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; ミニミニアメリカンドッグ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 18 ; 50 ; 1 ; 2.2 ; 6.5 ; - ; 0.1 ; 1個(標準=18 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; レストラン仕様 カルボナーラ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 120 ; 64 ; 3.2 ; 3 ; 6 ; - ; 2.4 ; 1食=120 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; レストラン仕様 カレー(中辛) ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 170 ; 203 ; 3.2 ; 12.8 ; 18.7 ; - ; 3 ; 1食=170 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; レストラン仕様 カレー(甘口) ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 170 ; 156 ; 2.7 ; 7.7 ; 19 ; - ; 2.4 ; 1食=170 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; レストラン仕様 カレー(辛口) ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 170 ; 179 ; 3.1 ; 8.8 ; 21.9 ; - ; 2.9 ; 1食=170 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; レストラン仕様 ハヤシ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 135 ; 153 ; 3.1 ; 9 ; 15 ; - ; 2 ; 1食=135 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; レストラン仕様 ボロネーゼ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 120 ; 104 ; 4.6 ; 2.5 ; 15.7 ; - ; 3.2 ; 1食=120 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; ローストサラダチキン ハーブ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 50 ; 95 ; 7.2 ; 7.3 ; 0 ; - ; 0.9 ; 1パック(標準=50 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; ローストサラダチキン プレーン ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 50 ; 85 ; 8.8 ; 5.5 ; 0 ; - ; 0.9 ; 1パック(標準=50 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 三元豚ひとくちかつ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 18 ; 54 ; 1.6 ; 3.5 ; 4.1 ; - ; 0.2 ; 1個(標準=18 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 三元豚ひとくちかつ(5個入) ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 18 ; 54 ; 1.6 ; 3.5 ; 4.1 ; - ; 0.2 ; 1個(標準=18 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 世界のお弁当 キーマカレー×ビリヤニ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 135 ; 261 ; 3.9 ; 11.3 ; 36 ; - ; 0.3 ; ビリヤニ1パック=135 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 世界のお弁当 シュクメルリ×バターライス ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 110 ; 162 ; 2.8 ; 4.5 ; 27.6 ; - ; 0.4 ; ライス1パック=110 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 世界のお弁当 バターチキン×ビリヤニ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 135 ; 261 ; 3.9 ; 11.3 ; 36 ; - ; 0.3 ; ビリヤニ1パック=135 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 世界のお弁当 ビーフストロガノフ×バターライス ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 110 ; 162 ; 2.8 ; 4.5 ; 27.6 ; - ; 0.4 ; ライス1パック=110 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 中華の名店 四川飯店監修 国産豚の四川焼売(シセンシュウマイ) ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 32 ; 72 ; 2.6 ; 4.4 ; 5.4 ; - ; 0.5 ; 1個(標準=32 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 中華の名店 四川飯店監修 小籠包 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 25 ; 44 ; 2 ; 1.6 ; 5.4 ; - ; 0.3 ; 1個(標準=25 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 中華の名店 四川飯店監修 海老焼売 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 27 ; 38 ; 1.7 ; 1.7 ; 4 ; - ; 0.4 ; 1個(標準=27 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 中華の名店 四川飯店監修 麻辣湯 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 204 ; 250 ; 7.8 ; 7.1 ; 38.8 ; - ; 6.7 ; 1パック=204 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 中華の名店 四川飯店監修 黒酢酢豚 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 28 ; 58 ; 3.8 ; 2.6 ; 4.8 ; - ; 0.6 ; 1個(標準=28 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 中華名菜® かに玉 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 172 ; 73 ; 2.2 ; 1.8 ; 12 ; - ; 3.3 ; 1回分=172 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 中華名菜® エビチリ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 218 ; 335 ; 8.7 ; 18.3 ; 33.8 ; - ; 5.5 ; 1パック=218 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 中華名菜® 中華丼 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 160 ; 108 ; 4.8 ; 4.2 ; 12.8 ; - ; 3.4 ; 1人前=160 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 中華名菜® 八宝菜 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 345 ; 307 ; 14.6 ; 18.1 ; 21.4 ; - ; 7.2 ; 【諫早プラント製造】1パック=345 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 中華名菜® 四川辛口 麻婆豆腐 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 91 ; 152 ; 6.6 ; 11 ; 6.7 ; - ; 4.5 ; 具:1回分=91 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 中華名菜® 回鍋肉 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 235 ; 348 ; 16.9 ; 16.1 ; 33.9 ; - ; 7.4 ; 1パック=235 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 中華名菜® 甘酢肉だんご ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 290 ; 522 ; 25.3 ; 24.5 ; 50.1 ; - ; 6.5 ;  ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 中華名菜® 酢豚 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 245 ; 376 ; 17.9 ; 14.5 ; 43.4 ; - ; 4.8 ; 【諫早プラント製造】1パック=245 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 中華名菜® 青椒肉絲 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 240 ; 291 ; 14 ; 13.7 ; 27.8 ; - ; 5.8 ; 1パック=240 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 中華名菜® 麻婆茄子 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 104 ; 166 ; 7.8 ; 10.7 ; 9.5 ; - ; 3 ; 1回分=104 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 中華名菜R かた焼きそば白湯味 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 285 ; 733 ; 14.8 ; 36 ; 87.5 ; - ; 7.3 ; 1パック=285 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; チキチキボーンR 丸かじりチキボン ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 100 ; 215 ; 15.4 ; 11.9 ; 11.5 ; - ; 2.3 ;  ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 和風おろしハンバーグ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 82 ; 124 ; 9.7 ; 6 ; 7.7 ; - ; 1.3 ; 1個=82 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 大玉炸肉丸子(オオダマシャーロウワンズ) ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 240 ; 498 ; 21.1 ; 27.4 ; 41.8 ; - ; 4.4 ; 1袋=240 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 天つゆ海老天 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 17.6 ; 47 ; 0.9 ; 2.5 ; 5.2 ; - ; 0.4 ; 1個(標準=17.6 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 徳用!チキンナゲット ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 100 ; 266 ; 8.5 ; 15 ; 24.2 ; - ; 1.5 ;  ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 月見てりたま風ハンバーグ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 82 ; 134 ; 8 ; 5.6 ; 12.9 ; - ; 1.4 ; 1個=82 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 柔らか とろとろ豚角煮 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 120 ; 361 ; 10.3 ; 31.3 ; 9.6 ; - ; 2.3 ; 1袋=120 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 柔らか ふんわり和風ハンバーグ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 150 ; 267 ; 14.3 ; 15.3 ; 17.9 ; - ; 2.4 ; 1袋=150 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 柔らか ほろっと手羽元の和だしカレー ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 140 ; 215 ; 17.6 ; 13.9 ; 4.8 ; - ; 2 ; 1袋=140 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 柔らか 豆腐と鶏肉のしっとりつくね ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 150 ; 194 ; 9 ; 10.7 ; 15.3 ; - ; 2.4 ; 1袋=150 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 桜姫®ローストサラダチキンプレーン ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 50 ; 87 ; 9.2 ; 5.5 ; 0 ; - ; 0.9 ; 1パック(標準=50 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 梅薫るチキンカツ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 17 ; 46 ; 1.8 ; 2.8 ; 3.4 ; - ; 0.2 ; 1個(標準=17 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 極み仕立て オレンジチキン ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 125 ; 281 ; 16.3 ; 14.1 ; 22.3 ; - ; 2.8 ; からあげ1袋=125 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 極み仕立て チキン南蛮 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 125 ; 278 ; 16 ; 14 ; 22 ; - ; 2.8 ; からあげ1袋=125 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 極み仕立て 油淋鶏 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 125 ; 277 ; 15.3 ; 13.9 ; 22.6 ; - ; 2.8 ; からあげ1袋=125 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 極み焼R 4種のチーズハンバーグ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 145 ; 273 ; 19.3 ; 17 ; 10.6 ; - ; 2.9 ; ハンバーグ1個=145 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 極み焼R デミグラスハンバーグ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 145 ; 273 ; 19.3 ; 17 ; 10.6 ; - ; 2.9 ; ハンバーグ1個=145 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 極み焼R 和風おろしハンバーグ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 145 ; 273 ; 19.3 ; 17 ; 10.6 ; - ; 2.9 ; ハンバーグ1個=145 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 中華名菜R 汁なし麻辣湯 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 167 ; 300 ; 7.7 ; 8.3 ; 48.7 ; - ; 5.4 ; 1パック=167 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 炸肉丸子(シャーロウワンズ) ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 124 ; 265 ; 10.7 ; 15 ; 21.9 ; - ; 2.4 ; 1袋=124 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 焼肉たれ 中辛 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 30 ; 51 ; 0.8 ; 0.3 ; 11.2 ; - ; 1.9 ; 1人前=30 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 焼肉たれ 味噌味 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 30 ; 56 ; 1.2 ; 0.2 ; 12.3 ; - ; 1.8 ; 1人前=30 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 焼肉たれ 甘口 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 30 ; 54 ; 0.7 ; 0.3 ; 12 ; - ; 1.8 ; 1人前=30 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 焼肉たれ 辛口 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 30 ; 50 ; 0.7 ; 0.2 ; 11.3 ; - ; 1.9 ; 1人前=30 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 甘辛レンコンの肉巻き ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 18 ; 29 ; 1.7 ; 1.2 ; 2.9 ; - ; 0.3 ; 1個(標準=18 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 生姜香るスープ餃子 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 228 ; 322 ; 17.6 ; 3.9 ; 54 ; - ; 7.6 ; 1パック=228 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 直火焼でおいしいミートボール テリヤキソース ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 61 ; 92 ; 4.8 ; 4.6 ; 7.8 ; - ; 1 ; 1パック=61 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 直火焼でおいしいミートボール トマト味のソース ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 61 ; 101 ; 4.8 ; 4.9 ; 9.3 ; - ; 1 ; 1パック=61 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 直火焼ミニハンバーグ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 16 ; 35 ; 1.8 ; 2.2 ; 1.9 ; - ; 0.3 ; 1個(標準=16 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 直火焼ミニハンバーグ 大容量パック ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 100 ; 220 ; 11.5 ; 13.9 ; 12.1 ; - ; 1.7 ;  ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 羽根付き 餃子 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 256 ; 398 ; 16.9 ; 12 ; 55.6 ; - ; 4 ; 1パック=256 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 肉巻き明太マヨ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 18 ; 38 ; 1.9 ; 2.3 ; 2.3 ; - ; 0.5 ; 1個(標準=18 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 肉汁滴るハンバーグ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 120 ; 275 ; 16.1 ; 19.4 ; 9 ; - ; 1.8 ; 1個=120 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 若鶏ももからあげ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 100 ; 240 ; 13 ; 13.2 ; 17.4 ; - ; 2.2 ;  ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 若鶏塩竜田揚げ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 16 ; 43 ; 1.9 ; 2.5 ; 3.1 ; - ; 0.3 ; 1個(標準=16 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 蒲焼鶏 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 95 ; 163 ; 13.3 ; 8.1 ; 9.1 ; - ; 1.4 ; 1パック=95 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 角煮(トンポーロー) ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 115 ; 226 ; 12.7 ; 13 ; 14.5 ; - ; 2.1 ; 1パック=115 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 豆腐ハンバーグ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 80 ; 145 ; 8 ; 8.4 ; 9.4 ; - ; 1.6 ; 1個(標準=80 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; わいわいごはん 豚から揚げともやしのニンニク醤油炒め ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 158 ; 388 ; 15.1 ; 22.2 ; 31.9 ; - ; 8.4 ; 1パック=158 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 鉄板焼きハンバーグ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 56 ; 108 ; 7.9 ; 6 ; 5.7 ; - ; 1 ; 1個(標準=56 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; わいわいごはん 鶏から揚げ黒酢あんかけ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 158 ; 330 ; 16.9 ; 14.3 ; 33.5 ; - ; 3.4 ; 1パック=158 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; わいわいごはん 鶏肉のガーリックバター醤油炒め ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 180 ; 273 ; 15.4 ; 11.1 ; 27.9 ; - ; 6.2 ; 1パック=180 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; 中華名菜R 麻婆豆腐 甘口 ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 120 ; 102 ; 6.1 ; 3 ; 12.7 ; - ; 6.7 ; 1回分=120 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; (生産終了)3種のチーズチキンカツ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 18 ; 50 ; 1.8 ; 3.1 ; 3.7 ; - ; 0.4 ; 1個(標準=18 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; (生産終了)たれづけ竜田揚げ 大容量パック ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 100 ; 234 ; 11.1 ; 12.2 ; 20 ; - ; 1.5 ;  ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; (生産終了)たれづけ鶏皮 塩だれ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 55 ; 264 ; 5.9 ; 21.2 ; 12.4 ; - ; 1.2 ; 1パック=55 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; (生産終了)たれづけ鶏皮 甘辛醤油だれ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 55 ; 238 ; 5.3 ; 17.5 ; 14.9 ; - ; 1.7 ; 1パック=55 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; (生産終了)ソースキャベツメンチカツ 大容量パック ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 100 ; 259 ; 7.1 ; 14.1 ; 26 ; - ; 2.2 ;  ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; (生産終了)タレづけカツ 大容量パック ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 100 ; 296 ; 10.3 ; 18.3 ; 22.6 ; - ; 2.8 ;  ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; (生産終了)大きなたれづけ唐揚げ ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 100 ; 271 ; 9.9 ; 17 ; 19.6 ; - ; 2.3 ;  ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; みんなの食卓® お米で作ったまあるいパン(5個入) ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 100 ; 253 ; 3.4 ; 4.8 ; 49 ; - ; 1.2 ;  ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; みんなの食卓® ポーク ウイニー ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 90 ; 293 ; 9.4 ; 25.6 ; 6.2 ; - ; 1.9 ; 1パック=90 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; みんなの食卓® 上級ハーフベーコン ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 55 ; 140 ; 8.2 ; 11.2 ; 1.7 ; - ; 1.3 ; 1パック=55 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; みんなの食卓® 上級ロースハム ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 52 ; 70 ; 10.3 ; 2.8 ; 1 ; - ; 1.3 ; 1パック=52 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; みんなの食卓® 小さなシャウエッセン ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 79 ; 256 ; 9.8 ; 23.1 ; 2.3 ; - ; 1.5 ; 1パック=79 ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; みんなの食卓® 米粉のパンケーキメープル ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 100 ; 267 ; 3.1 ; 5.3 ; 51.8 ; - ; 1.3 ;  ; https://www.nipponham.co.jp/products/ingredients_list/
+日本ハム ; みんなの食卓® ふっくら米粉パンスライス ; にっぽんはむ にほんはむ 日本ハム ういんなー ウインナー そーせーじ はむ ハム ; 100 ; 277 ; 3.2 ; 6.2 ; 52.1 ; - ; 1.3 ;  ; https://www.nipponham.co.jp/products/ingredients_list/
