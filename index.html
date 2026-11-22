@@ -179,7 +179,7 @@
   .qrow > button { flex: none; }
   .scanbtn { width: 48px; padding: 0; display: grid; place-items: center; }
   .janbar { display: flex; gap: 8px; align-items: center; justify-content: space-between; background: var(--card); border-radius: 14px; padding: 10px 12px; margin-bottom: 10px; font-size: 13px; }
-  .janbar > button { flex: none; white-space: nowrap; }
+  .janbar > button, .janbar .janacts { flex: none; white-space: nowrap; display: flex; flex-direction: column; gap: 4px; }
   .scan { position: relative; border-radius: 16px; overflow: hidden; background: #000; aspect-ratio: 4 / 3; margin-bottom: 10px; }
   .scan video { width: 100%; height: 100%; object-fit: cover; display: block; }
   .scan .aim { position: absolute; left: 5%; right: 5%; top: 30%; bottom: 30%; border: 3px solid var(--p1); border-radius: 12px; box-shadow: 0 0 0 999px rgba(0,0,0,.35); pointer-events: none; }
@@ -281,7 +281,7 @@ function normalize(s) {
   for (const [d, w] of Object.entries(s.weights || {})) if (isDay(d) && numOr(w, 0) > 0) f.weights[d] = +w;
   f.custom = (Array.isArray(s.custom) ? s.custom : []).filter(x => x && x.name).map(x => ({
     id: String(x.id || 'c:' + uid()), name: String(x.name), kcal: numOr(x.kcal, 0), p: numOr(x.p, 0), f: numOr(x.f, 0), c: numOr(x.c, 0),
-    fib: numOr(x.fib, 0), salt: numOr(x.salt, 0), unitLabel: String(x.unitLabel || ''), unitG: numOr(x.unitG, 0) }));
+    fib: numOr(x.fib, 0), salt: numOr(x.salt, 0), unitLabel: String(x.unitLabel || ''), unitG: numOr(x.unitG, 0), rough: x.rough ? String(x.rough) : '' }));
   const rc = st.recipe || {};
   f.settings.recipe = { prefs: String(rc.prefs || '').slice(0, 2000), template: String(rc.template || '').slice(0, 6000) };
   f.sets = (Array.isArray(s.sets) ? s.sets : []).filter(x => x && x.name && Array.isArray(x.items))
@@ -334,7 +334,7 @@ async function loadDB() {
   } catch (e) { dbError = true; }
   render();
 }
-const customFood = x => ({ id: x.id, name: x.name, official: '', kcal: x.kcal, p: x.p, f: x.f, c: x.c, fib: x.fib || 0, salt: x.salt || 0, custom: true,
+const customFood = x => ({ id: x.id, name: x.name, official: x.rough ? `ざっくり登録（たんぱく質・脂質・炭水化物・食塩は「${x.rough}」の一般的な割合からの目安）` : '', rough: x.rough || '', kcal: x.kcal, p: x.p, f: x.f, c: x.c, fib: x.fib || 0, salt: x.salt || 0, custom: true,
   units: x.unitG > 0 ? [[x.unitLabel || '1食分', x.unitG]] : [], key: norm(x.name) });
 function foodById(id) {
   if (typeof id === 'string' && id.startsWith('c:')) { const x = state.custom.find(c => c.id === id); return x ? customFood(x) : null; }
@@ -492,7 +492,7 @@ function searchFoods(q) {
   return hits.sort((a, b) => a[0] - b[0] || (a[2].shop && a[2].shop === b[2].shop ? a[2].ord - b[2].ord : a[1] - b[1])).slice(0, 800).map(h => h[2]);
 }
 const foodRow = fd => `<button class="row" data-act="pick-food" data-id="${esc(fd.id)}">
-  <span class="tx"><b>${esc(fd.name)}</b><small>${per100(fd)}</small></span>${fd.custom ? '<span class="tag">マイ食品</span>' : fd.shop ? `<span class="tag">${esc(fd.shop)}</span>` : fd.est ? '<span class="tag">目安</span>' : ''}</button>`;
+  <span class="tx"><b>${esc(fd.name)}</b><small>${per100(fd)}</small></span>${fd.custom ? `<span class="tag">${fd.rough ? 'ざっくり' : 'マイ食品'}</span>` : fd.shop ? `<span class="tag">${esc(fd.shop)}</span>` : fd.est ? '<span class="tag">目安</span>' : ''}</button>`;
 function renderResults() {
   const box = $('#qRes'); if (!box) return;
   const q = $('#q').value.trim();
@@ -511,14 +511,14 @@ function renderResults() {
   }
   const hits = searchFoods(q);
   box.innerHTML = status + (hits.length ? `<div class="results">${hits.map(foodRow).join('')}</div>` : '<div class="empty"><b>見つかりませんでした</b>別の呼び方で試すか、マイ食品として登録できます</div>')
-    + `<button type="button" class="wide" data-act="new-custom" data-name="${esc(q)}" style="margin-top:12px">「${esc(q)}」をマイ食品として登録</button>`;
+    + `<div class="two" style="margin-top:12px"><button type="button" data-act="quick-custom" data-name="${esc(q)}">ざっくり登録（カロリーだけ）</button><button type="button" data-act="new-custom" data-name="${esc(q)}">表示を見て登録</button></div>`;
 }
 const GENRES = [['寿司', '🍣 寿司'], ['イタリアン', '🍝 イタリアン'], ['居酒屋', '🍺 居酒屋'], ['焼肉', '🥩 焼肉'], ['中華', '🥟 中華'], ['天ぷら', '🍤 天ぷら'],
   ['しゃぶしゃぶ', '🍲 しゃぶしゃぶ'], ['すき焼き', '🍲 すき焼き'], ['お好み焼き', 'お好み焼き'], ['洋食', '🍳 洋食'], ['カフェ', '☕ カフェ'], ['韓国', '韓国'], ['エスニック', 'エスニック'], ['ファミレス', 'ファミレス'], ['ビュッフェ', 'ビュッフェ']];
 acts.genre = el => { const i = $('#q'); i.value = 'ざっくり ' + el.dataset.q; renderResults(); };
 function openSearch(meal, jan) {
   openSheet(`<h2>${mealName(meal)}に追加<button type="button" class="text" data-act="close">閉じる</button></h2>
-    ${jan ? `<div class="janbar"><span>バーコード <b class="num">${esc(jan)}</b> はまだ登録がありません。食品を選ぶと覚えて、次からは読み取るだけで出ます。</span><button type="button" class="text" data-act="jan-forget">覚えない</button></div>` : ''}
+    ${jan ? `<div class="janbar"><span>バーコード <b class="num">${esc(jan)}</b> はまだ登録がありません。食品を選ぶと覚えて、次からは読み取るだけで出ます。載っていなければ「ざっくり登録」で。</span><span class="janacts"><button type="button" class="text" data-act="quick-custom">ざっくり登録</button><button type="button" class="text" data-act="jan-forget">覚えない</button></span></div>` : ''}
     <div class="qrow"><input type="search" id="q" placeholder="食品名でさがす（例：ごはん、とりむね）" enterkeyhint="search" aria-label="食品名でさがす">
       <button type="button" class="scanbtn" data-act="scan" aria-label="バーコードを読み取る" title="バーコード"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 7V4h3M21 7V4h-3M3 17v3h3M21 17v3h-3M7 8v8M10 8v8M13 8v8M16 8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
     <div id="qRes"></div>`, { type: 'search', meal, jan }, true);
@@ -696,7 +696,7 @@ views.foods = el => {
   const mem = [...memory().values()].sort((a, b) => b.n - a.n || (a.last < b.last ? 1 : -1)).slice(0, 20).map(r => {
     const top = MEALS.map(m => [r.by[m[0]] ? r.by[m[0]].n : 0, m[1]]).sort((a, b) => b[0] - a[0])[0];
     return `<button class="row" data-act="mem-add" data-id="${esc(r.id)}"><span class="tx"><b>${esc(r.name)}</b><small>${r.n}回・最後は ${md(r.last)}・${top[1]}が多い</small></span><span class="tag">＋ 記録</span></button>`; }).join('');
-  el.innerHTML = `<button class="primary wide" data-act="new-custom">＋ 食品を登録</button>
+  el.innerHTML = `<div class="two"><button class="primary" data-act="new-custom">＋ 表示を見て登録</button><button data-act="quick-custom">＋ ざっくり登録</button></div>
     <p class="sec">登録した食品（${state.custom.length}）</p>
     <div class="card">${rows || '<div class="empty"><b>まだありません</b>よく食べる商品や自炊メニューを、パッケージの栄養成分表示を見ながら登録できます</div>'}</div>
     <p class="note" style="margin:8px 4px 0">登録した食品は、食事を追加するときの検索でいちばん上に出ます。</p>
@@ -724,6 +724,50 @@ function openCustom(x, then) {
     <div class="acts">${x && x.id ? '<button type="button" class="text danger" data-act="del-custom">削除</button>' : ''}<button class="primary">保存する</button></div>`,
     { type: 'custom', id: x && x.id || null, then });
 }
+/* ---------- ざっくり登録（名前とカロリーだけ。PFC は種類からの目安） ---------- */
+// [種類, たんぱく質・脂質・炭水化物のエネルギー比（%）, 100kcalあたりの食塩 g, 100kcalあたりの食物繊維 g]
+const ROUGH = [['甘い飲み物・エナジードリンク', [0, 0, 100], 0.05, 0], ['お菓子（甘い）', [5, 40, 55], 0.1, 0.4], ['スナック（しょっぱい）', [5, 55, 40], 0.35, 0.6],
+  ['ご飯・麺・パン', [12, 22, 66], 0.45, 0.6], ['弁当・定食', [16, 30, 54], 0.5, 0.5], ['揚げ物・肉のおかず', [22, 55, 23], 0.4, 0.2],
+  ['魚・あっさりおかず', [35, 30, 35], 0.5, 0.3], ['サラダ・野菜', [10, 45, 45], 0.4, 2], ['お酒', [2, 0, 25], 0.01, 0], ['わからない', [15, 25, 60], 0.3, 0.5]];
+function openQuick(name, then) {
+  openSheet(`<h2>ざっくり登録<button type="button" class="text" data-act="close">閉じる</button></h2>
+    <p class="note">名前とカロリーだけで登録できます。たんぱく質・脂質・炭水化物・食塩は、選んだ種類の一般的な割合から目安で入ります（あとから「表示を見て登録」で直せます）。</p>
+    <label class="f"><span>名前</span><input type="text" name="name" maxlength="60" value="${esc(name || '')}" placeholder="例：モンスター エナジー"></label>
+    <div class="two">
+      <label class="f"><span>数え方</span><input type="text" name="unitLabel" maxlength="12" value="1個" placeholder="1本、1個、1杯 など"></label>
+      ${numField('1つあたりの kcal', 'kcal', '', true)}
+    </div>
+    ${numField('1つの重さ g・ml（わかれば）', 'unitG', '')}
+    <div class="f"><span>種類</span><div class="chips">${ROUGH.map(([n], i) => `<label class="pick"><input type="radio" name="kind" value="${i}" ${i === ROUGH.length - 1 ? 'checked' : ''}><span>${n}</span></label>`).join('')}</div></div>
+    <p class="note num" id="quickPreview" aria-live="polite"></p>
+    <div class="acts"><button class="primary">保存して記録する</button></div>`, { type: 'quick', then }, true);
+  updateQuick();
+}
+function readQuick(form) {
+  const kcal = toNum(form.get('kcal')), g = numOr(form.get('unitG'), 0), [kind, [sp, sf, sc], salt, fib] = ROUGH[+form.get('kind') || 0];
+  if (!(kcal >= 0)) return null;
+  return { kcal, kind, g: g > 0 ? g : 100, given: g > 0, p: kcal * sp / 100 / 4, f: kcal * sf / 100 / 9, c: kcal * sc / 100 / 4, salt: kcal / 100 * salt, fib: kcal / 100 * fib };
+}
+function updateQuick() {
+  const f = $('#sheetForm'), out = $('#quickPreview'); if (!f || !out || !sheetCtx || sheetCtx.type !== 'quick') return;
+  const r = readQuick(new FormData(f));
+  out.textContent = r ? `1つあたり ${kc(r.kcal)}kcal・P${fmt(r.p)} F${fmt(r.f)} C${fmt(r.c)}・食塩 ${fmt(r.salt)}g（目安）` : '';
+}
+document.addEventListener('input', e => { if (sheetCtx && sheetCtx.type === 'quick') updateQuick(); });
+document.addEventListener('change', e => { if (sheetCtx && sheetCtx.type === 'quick') updateQuick(); });
+submits.quick = (form, ctx) => {
+  const name = String(form.get('name')).trim(), label = String(form.get('unitLabel')).trim() || '1個', r = readQuick(form);
+  if (!name) { toast('名前を入力してください'); return; }
+  if (!r || String(form.get('kcal')).trim() === '') { toast('カロリー（kcal）を数字で入力してください'); return; }
+  const k = 100 / r.g, q = v => Math.round(v * k * 100) / 100;
+  const x = { id: 'c:' + uid(), name, kcal: q(r.kcal), p: q(r.p), f: q(r.f), c: q(r.c), fib: q(r.fib), salt: q(r.salt), unitLabel: label, unitG: r.g, rough: r.kind };
+  state.custom.unshift(x);
+  const jan = ctx.then && ctx.then.jan; if (jan) state.barcodes[jan] = x.id;
+  save(); render();
+  if (ctx.then && ctx.then.meal) { openAmount(customFood(x), { meal: ctx.then.meal }); toast(jan ? 'ざっくり登録して、バーコードも覚えました' : 'ざっくり登録しました'); }
+  else { closeSheet(); toast('ざっくり登録しました'); }
+};
+acts['quick-custom'] = el => openQuick(el.dataset.name || ($('#q') && $('#q').value.trim()) || '', sheetCtx && sheetCtx.type === 'search' ? { meal: sheetCtx.meal, jan: sheetCtx.jan } : null);
 acts['new-custom'] = el => openCustom(el.dataset.name ? { name: el.dataset.name, unitLabel: '', unitG: 0 } : null, sheetCtx && sheetCtx.type === 'search' ? { meal: sheetCtx.meal } : null);
 acts['edit-custom'] = el => { const x = state.custom.find(c => c.id === el.dataset.id); if (x) openCustom(x, null); };
 submits.custom = (form, ctx) => {
