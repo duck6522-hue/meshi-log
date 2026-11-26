@@ -165,6 +165,7 @@
   .sug { display: flex; gap: 8px; overflow-x: auto; padding: 8px 2px 2px; scrollbar-width: none; }
   .sug::-webkit-scrollbar { display: none; }
   .chip { flex: none; background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 6px 12px; font-size: 13px; white-space: nowrap; min-height: 36px; }
+  .chip.rough { background: linear-gradient(135deg, var(--p1), var(--p2)); color: var(--on); border-color: transparent; font-weight: 800; }
   .chip.mem { border-color: color-mix(in srgb, var(--p2) 45%, var(--line)); background: var(--tint); color: var(--pt); }
   .chip small { font-weight: 400; margin-left: 4px; opacity: .85; }
   .week { position: relative; display: flex; gap: 6px; height: 110px; padding-bottom: 20px; }
@@ -437,7 +438,7 @@ views.today = el => {
   const meals = MEALS.map(([m, name]) => {
     const items = list.filter(e => e.meal === m), mt = sumEntries(items);
     const prev = items.length ? [] : (state.meals[addDays(curDay, -1)] || []).filter(e => e.meal === m);
-    const chips = suggest(m, list).map(r => `<button class="chip mem" data-act="quick" data-meal="${m}" data-id="${esc(r.id)}">＋ ${esc(r.name)}<small>${esc(amountShort(r.by[m].e))}</small></button>`).join('')
+    const chips = `<button class="chip rough" data-act="rough" data-meal="${m}">⚡ ざっくり記録</button>` + suggest(m, list).map(r => `<button class="chip mem" data-act="quick" data-meal="${m}" data-id="${esc(r.id)}">＋ ${esc(r.name)}<small>${esc(amountShort(r.by[m].e))}</small></button>`).join('')
       + (prev.length ? `<button class="chip" data-act="copy-prev" data-meal="${m}">前日の${name}をコピー<small>${prev.length}品</small></button>` : '')
       + (items.length >= 2 ? `<button class="chip" data-act="save-set" data-meal="${m}">この組み合わせをセットに保存</button>` : '');
     const rows = items.map(e => { const et = sumEntries([e]); return `<button class="row" data-act="edit-entry" data-id="${esc(e.id)}">
@@ -1038,7 +1039,7 @@ function addItems(meal, items, msg) {
   const list = state.meals[curDay] || (state.meals[curDay] = []);
   for (const it of items) {
     const e = { id: uid(), meal, ...freshen(item(it)) }; list.push(e);
-    if (e.foodId != null) state.recent = [{ id: e.foodId, unit: e.unit, qty: e.qty }, ...state.recent.filter(r => r.id !== e.foodId)].slice(0, 30);
+    if (e.foodId != null && e.foodId !== ROUGH_ID) state.recent = [{ id: e.foodId, unit: e.unit, qty: e.qty }, ...state.recent.filter(r => r.id !== e.foodId)].slice(0, 30);
   }
   save(); closeSheet(); render(); toast(msg, true);
 }
@@ -1055,6 +1056,38 @@ acts['mem-add'] = el => {
   const meal = MEALS.map(m => m[0]).sort((a, b) => (r.by[b] ? r.by[b].n : 0) - (r.by[a] ? r.by[a].n : 0))[0], e = r.by[meal].e, fd = foodById(r.id);
   curDay = dayStr();
   openAmount(fd || { id: e.foodId, name: e.name, official: '', ...nutOf(e), units: e.unit === 'g' ? [] : [[e.unit, e.unitG]] }, { meal });
+};
+
+/* ---------- ざっくり記録（だいたいこんな感じ、をワンタップで） ---------- */
+const ROUGH_ID = 's:ざっくり', ROUGH_TAG = { breakfast: 'あさ', lunch: 'ひる', dinner: 'よる', snack: 'おやつ' };
+const ROUGH_SIZES = [['少なめ', 0.7], ['ふつう', 1], ['多め', 1.3]];
+let roughSize = 1;
+const roughFoods = meal => DB ? DB.list.filter(fd => fd.alts && fd.alts.includes('にちじょう') && fd.alts.includes(ROUGH_TAG[meal])) : [];
+function openRough(meal) {
+  const foods = roughFoods(meal), unitG = fd => fd.units[0][1];
+  const rows = foods.map(fd => `<button class="row" data-act="rough-add" data-id="${esc(fd.id)}"><span class="tx"><b>${esc(fd.name.replace(/^ざっくり：/, ''))}</b></span>
+    <span class="kc">${kc(fd.kcal * unitG(fd) / 100 * roughSize)}<small>kcal</small></span></button>`).join('');
+  openSheet(`<h2>${mealName(meal)}をざっくり記録<button type="button" class="text" data-act="close">閉じる</button></h2>
+    <p class="note">いちばん近いものをタップするだけで記録されます。細かく合っていなくて大丈夫です。</p>
+    <div class="seg" role="group" aria-label="量">${ROUGH_SIZES.map(([l, k]) => `<label class="pick"><input type="radio" name="rsize" value="${k}" ${k === roughSize ? 'checked' : ''}><span>${l}</span></label>`).join('')}</div>
+    <div class="card" style="margin-top:12px">${rows || '<div class="empty">食品データを読み込み中です</div>'}</div>
+    <p class="sec">カロリーだけで記録</p>
+    <div class="qrow"><input type="text" id="roughKcal" inputmode="numeric" autocomplete="off" placeholder="だいたい何kcal？（例：600）" aria-label="だいたいのカロリー"><button type="button" data-act="rough-kcal">記録</button></div>
+    <p class="note">数字だけのときは、たんぱく質15%・脂質28%・炭水化物57%のふつうのバランスとして目安を入れます。</p>`, { type: 'rough', meal }, true);
+}
+acts.rough = el => openRough(el.dataset.meal);
+document.addEventListener('change', e => { if (e.target.name === 'rsize' && sheetCtx && sheetCtx.type === 'rough') { roughSize = +e.target.value; openRough(sheetCtx.meal); } });
+acts['rough-add'] = el => {
+  const fd = foodById(parseId(el.dataset.id)), meal = sheetCtx && sheetCtx.meal; if (!fd || !meal) return;
+  const [unit, g] = fd.units[0], size = ROUGH_SIZES.find(s => s[1] === roughSize) || ROUGH_SIZES[1];
+  addItems(meal, [{ foodId: fd.id, name: fd.name, grams: g * roughSize, qty: roughSize, unit, unitG: g, ...nutOf(fd) }],
+    `${fd.name.replace(/^ざっくり：/, '')}（${size[0]}）を${mealName(meal)}に記録しました`);
+};
+acts['rough-kcal'] = () => {
+  const meal = sheetCtx && sheetCtx.meal, k = toNum(($('#roughKcal').value || '').normalize('NFKC'));
+  if (!(k > 0 && k < 5000)) { toast('カロリーを数字で入力してください'); return; }
+  addItems(meal, [{ foodId: ROUGH_ID, name: `ざっくり：だいたい${Math.round(k)}kcal`, grams: 100, qty: 1, unit: '1食', unitG: 100,
+    kcal: k, p: k * 0.15 / 4, f: k * 0.28 / 9, c: k * 0.57 / 4, fib: k / 100 * 0.6, salt: k / 100 * 0.35 }], `だいたい${Math.round(k)}kcal を${mealName(meal)}に記録しました`);
 };
 
 /* ---------- マイセット（よくある組み合わせ） ---------- */
