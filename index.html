@@ -514,7 +514,7 @@ function renderResults() {
     + `<div class="two" style="margin-top:12px"><button type="button" data-act="quick-custom" data-name="${esc(q)}">ざっくり登録（カロリーだけ）</button><button type="button" data-act="new-custom" data-name="${esc(q)}">表示を見て登録</button></div>`;
 }
 const GENRES = [['寿司', '🍣 寿司'], ['イタリアン', '🍝 イタリアン'], ['居酒屋', '🍺 居酒屋'], ['焼肉', '🥩 焼肉'], ['中華', '🥟 中華'], ['天ぷら', '🍤 天ぷら'],
-  ['しゃぶしゃぶ', '🍲 しゃぶしゃぶ'], ['すき焼き', '🍲 すき焼き'], ['お好み焼き', 'お好み焼き'], ['洋食', '🍳 洋食'], ['カフェ', '☕ カフェ'], ['韓国', '韓国'], ['エスニック', 'エスニック'], ['ファミレス', 'ファミレス'], ['ビュッフェ', 'ビュッフェ']];
+  ['しゃぶしゃぶ', '🍲 しゃぶしゃぶ'], ['すき焼き', '🍲 すき焼き'], ['お好み焼き', 'お好み焼き'], ['洋食', '🍳 洋食'], ['カフェ', '☕ カフェ'], ['韓国', '韓国'], ['エスニック', 'エスニック'], ['ファミレス', 'ファミレス'], ['ビュッフェ', 'ビュッフェ'], ['そば', '🍜 そば・うどん'], ['ラーメン', '🍜 ラーメン'], ['定食', '🍱 定食'], ['とんかつ', 'とんかつ'], ['焼き鳥', '🍢 焼き鳥'], ['ハンバーガー', '🍔 ハンバーガー'], ['バー（', '🍸 バー']];
 acts.genre = el => { const i = $('#q'); i.value = 'ざっくり ' + el.dataset.q; renderResults(); };
 function openSearch(meal, jan) {
   openSheet(`<h2>${mealName(meal)}に追加<button type="button" class="text" data-act="close">閉じる</button></h2>
